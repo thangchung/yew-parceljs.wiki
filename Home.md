@@ -13,5 +13,6 @@
   - https://github.com/tailwindadmin/admin 
 
 - We might clone this https://github.com/itswadesh/svelte-commerce, good ref at https://github.com/aniftyco/awesome-tailwindcss#open-source-projects
+- Look at the admin panel in this project, it is so cool, we might get it to local then run to see what happens https://github.com/shuup/shuup
 
 
