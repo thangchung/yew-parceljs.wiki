@@ -12,6 +12,6 @@
   - https://github.com/estevanmaito/windmill-dashboard
   - https://github.com/tailwindadmin/admin 
 
-- We might clone this https://github.com/itswadesh/svelte-commerce
+- We might clone this https://github.com/itswadesh/svelte-commerce, good ref at https://github.com/aniftyco/awesome-tailwindcss#open-source-projects
 
 
